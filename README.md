@@ -1,13 +1,10 @@
-# DealUp — smart download link
+# dealup09.com
 
-One link for both stores. The page checks the visitor's device:
-
-| Device | Goes to |
+| Path | What it does |
 | --- | --- |
-| Android | Google Play — https://play.google.com/store/apps/details?id=com.dealup.zeronine.ai |
-| iPhone / iPad | App Store — https://apps.apple.com/in/app/dealup/id6800830848 |
-| Desktop / other | Page with both download buttons |
+| `/` (`index.html`) | Placeholder home page. Replace with the DealUp website. |
+| `/applinks/` (`applinks/index.html`) | Smart app link: Android → Google Play, iPhone/iPad → App Store, desktop → page with both buttons. |
 
-`404.html` is a copy of `index.html`, so any path under the site (e.g. `/invite/abc`) also redirects.
+Store links live at the top of `applinks/index.html` (`ANDROID_URL`, `IOS_URL`).
 
-To change a store link, edit `ANDROID_URL` / `IOS_URL` at the top of `index.html`, then copy it over `404.html`.
+Hosted on GitHub Pages with the custom domain in `CNAME`.

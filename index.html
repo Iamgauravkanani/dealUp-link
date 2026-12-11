@@ -3,111 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DealUp — Download the App</title>
-  <meta name="description" content="Join me on DealUp for Unlimited Broadcast. Connect. Deal. Grow.">
+  <title>DealUp — Connect. Deal. Grow.</title>
+  <meta name="description" content="DealUp — for unlimited broadcast. Website coming soon.">
   <meta name="theme-color" content="#2DB82D">
-
-  <!-- Link preview (WhatsApp, Telegram, etc.) -->
-  <meta property="og:title" content="DealUp — For Unlimited Broadcast">
-  <meta property="og:description" content="Join me on DealUp for Unlimited Broadcast. Connect. Deal. Grow.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="logo.jpg">
-
-  <link rel="icon" href="logo.jpg">
-  <link rel="apple-touch-icon" href="apple-touch-icon.jpg">
-
-  <script>
-    // ===== Store links: change these if they ever move =====
-    var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.dealup.zeronine.ai";
-    var IOS_URL = "https://apps.apple.com/in/app/dealup/id6800830848";
-    // =======================================================
-
-    function detectDevice() {
-      var ua = navigator.userAgent || navigator.vendor || "";
-      if (/android/i.test(ua)) return "android";
-      if (/iPhone|iPod|iPad/i.test(ua)) return "ios";
-      // iPadOS 13+ reports itself as a Mac; touch support gives it away
-      if (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1) return "ios";
-      return "desktop";
-    }
-
-    var device = detectDevice();
-    if (device === "android") window.location.replace(ANDROID_URL);
-    else if (device === "ios") window.location.replace(IOS_URL);
-  </script>
-
+  <meta property="og:title" content="DealUp — Connect. Deal. Grow.">
+  <meta property="og:image" content="https://dealup09.com/logo.jpg">
+  <link rel="icon" href="/logo.jpg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.jpg">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: #f4f7f4;
-      color: #1d252c;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
+      background: #f4f7f4; color: #1d252c; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center;
     }
-    .card {
-      background: #fff;
-      border-radius: 24px;
-      padding: 32px 28px;
-      max-width: 400px;
-      width: 100%;
-      text-align: center;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    img { width: 200px; height: 200px; }
+    p { color: #5b6670; margin: 8px 0 24px; }
+    a {
+      display: inline-block; background: #2DB82D; color: #fff; text-decoration: none;
+      padding: 14px 28px; border-radius: 14px; font-weight: 600;
     }
-    .logo { width: 180px; height: 180px; display: block; margin: 0 auto 8px; }
-    .status { color: #5b6670; font-size: 15px; line-height: 1.5; margin-bottom: 24px; }
-    .spinner {
-      width: 28px; height: 28px; margin: 0 auto 16px;
-      border: 3px solid rgba(45, 184, 45, 0.2); border-top-color: #2DB82D;
-      border-radius: 50%; animation: spin 0.9s linear infinite;
-    }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .buttons { display: flex; flex-direction: column; gap: 12px; }
-    .btn {
-      display: flex; align-items: center; justify-content: center; gap: 10px;
-      padding: 14px 20px; border-radius: 14px; text-decoration: none;
-      font-size: 15px; font-weight: 600;
-    }
-    .btn svg { width: 20px; height: 20px; fill: currentColor; }
-    .btn-android { background: #2DB82D; color: #fff; }
-    .btn-android:hover { background: #249a24; }
-    .btn-ios { background: #1d252c; color: #fff; }
-    .btn-ios:hover { background: #333d45; }
-    .note { color: #8a949c; font-size: 12px; margin-top: 20px; }
-    .desktop .spinner { display: none; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <img class="logo" src="logo.jpg" alt="DealUp — Connect. Deal. Grow.">
-
-    <div class="spinner"></div>
-    <p class="status" id="status">Opening the store for your device…</p>
-
-    <div class="buttons">
-      <a class="btn btn-android" id="btn-android" href="https://play.google.com/store/apps/details?id=com.dealup.zeronine.ai">
-        <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186c-.37-.367-.61-.926-.61-1.583V3.397c0-.657.24-1.216.61-1.583zm11.39 11.39l2.457 2.458-11.134 6.428 8.677-8.886zm0-2.408L6.322 1.91 17.456 8.34l-2.457 2.456zm1.205 1.204l3.528 2.037c.806.466.806 1.226 0 1.692l-3.528 2.037-2.316-2.316 2.316-2.316z"/></svg>
-        Get it on Google Play
-      </a>
-      <a class="btn btn-ios" id="btn-ios" href="https://apps.apple.com/in/app/dealup/id6800830848">
-        <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 1.01-2.87-.96.04-2.12.64-2.79 1.43-.59.68-1.1 1.77-.96 2.81 1.08.08 2.12-.59 2.74-1.37z"/></svg>
-        Download on the App Store
-      </a>
-    </div>
-
-    <p class="note">Not redirected? Tap the button for your phone above.</p>
-  </div>
-
-  <script>
-    document.getElementById("btn-android").href = ANDROID_URL;
-    document.getElementById("btn-ios").href = IOS_URL;
-    if (device === "desktop") {
-      document.body.classList.add("desktop");
-      document.getElementById("status").textContent = "Get the DealUp app on your phone:";
-    }
-  </script>
+  <main>
+    <img src="/logo.jpg" alt="DealUp — Connect. Deal. Grow.">
+    <p>Our website is coming soon.</p>
+    <a href="/applinks/">Get the app</a>
+  </main>
 </body>
 </html>
