@@ -13,7 +13,9 @@ The DealUp landing page and the smart app link, hosted on GitHub Pages.
 
 - `css/style.css`: all styles
 - `js/main.js`: scroll reveal, 3D tilt cards, nav
-- `src/scene.js`: the 3D hero (person holding a phone with the QR). **Edit this file, then build**; `js/scene.min.js` is generated from it.
+- `src/scene.js`: the 3D hero scene. **Edit this file, then build**; `js/scene.min.js` is generated from it.
+- `assets/dealup-man.glb`: the realistic 3D man holding the QR phone (4.9 MB, loads after the page). How to rebuild it: `tools/character/README.md`
+- `js/draco/`: decoder for the compressed 3D model
 - `assets/`: icon, app icons, social share image (`og-image.jpg`)
 - `tools/make_qr.py`: regenerates the QR images (needs `pip install segno pillow`)
 - `robots.txt`, `sitemap.xml`, `site.webmanifest`, `CNAME` (the domain), `.nojekyll`

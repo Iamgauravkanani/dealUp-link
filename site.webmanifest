@@ -1,7 +1,7 @@
 {
   "name": "DealUp",
   "short_name": "DealUp",
-  "description": "Dealer-to-dealer mobile trading app.",
+  "description": "Free chat app with unlimited broadcast.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#f7fbf6",
