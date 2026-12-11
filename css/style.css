@@ -118,6 +118,8 @@ h1 {
 .hero-qr img { border-radius: 12px; }
 .hero-qr p { font-size: 14px; color: var(--muted); line-height: 1.4; }
 .hero-qr strong { color: var(--ink); }
+.inline-link { color: var(--green-d); font-weight: 700; text-decoration: none; }
+.inline-link:hover { text-decoration: underline; }
 
 .hero-visual { position: relative; height: min(680px, 78vh); min-height: 460px; }
 .hero-3d { position: absolute; inset: -40px -70px -10px -30px; pointer-events: none; }

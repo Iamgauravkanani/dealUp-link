@@ -9,6 +9,11 @@ The DealUp landing page and the smart app link, hosted on GitHub Pages.
 | `/qr/` | `qr/*.png` | Download QR code and printable poster (both point to `/applinks/`) |
 | any other | `404.html` | Not-found page |
 
+Related sites (Firebase Hosting, project `dealup-4bafa`, deployed from the repo root with `firebase deploy`):
+
+- **web.dealup09.com**: DealUp Web (`webapp/`, hosting target `web`, site `dealup-web-test`)
+- **admin.dealup09.com**: admin panel (`admin/`, hosting target `admin`, site `dealup-4bafa`)
+
 ## Folders
 
 - `css/style.css`: all styles
