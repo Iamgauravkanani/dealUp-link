@@ -1,10 +1,50 @@
-# dealup09.com
+# dealup09.com website
 
-| Path | What it does |
-| --- | --- |
-| `/` (`index.html`) | Placeholder home page. Replace with the DealUp website. |
-| `/applinks/` (`applinks/index.html`) | Smart app link: Android → Google Play, iPhone/iPad → App Store, desktop → page with both buttons. |
+The DealUp landing page and the smart app link, hosted on GitHub Pages.
 
-Store links live at the top of `applinks/index.html` (`ANDROID_URL`, `IOS_URL`).
+| Path | File | What it is |
+| --- | --- | --- |
+| `/` | `index.html` | Landing page with the 3D hero, features, QR download and FAQ |
+| `/applinks/` | `applinks/index.html` | Smart app link: Android → Google Play, iPhone/iPad → App Store, computer → both buttons |
+| `/qr/` | `qr/*.png` | Download QR code and printable poster (both point to `/applinks/`) |
+| any other | `404.html` | Not-found page |
 
-Hosted on GitHub Pages with the custom domain in `CNAME`.
+## Folders
+
+- `css/style.css`: all styles
+- `js/main.js`: scroll reveal, 3D tilt cards, nav
+- `src/scene.js`: the 3D hero (person holding a phone with the QR). **Edit this file, then build**; `js/scene.min.js` is generated from it.
+- `assets/`: icon, app icons, social share image (`og-image.jpg`)
+- `tools/make_qr.py`: regenerates the QR images (needs `pip install segno pillow`)
+- `robots.txt`, `sitemap.xml`, `site.webmanifest`, `CNAME` (the domain), `.nojekyll`
+
+## Work on it
+
+```bash
+cd website
+npm install          # first time only
+npm run build        # after editing src/scene.js
+npm run serve        # preview at http://localhost:8080
+```
+
+## Publish to dealup09.com
+
+```bash
+npm run deploy                     # builds, then runs ./deploy.sh
+./deploy.sh "Changed FAQ text"     # publish without rebuilding
+```
+
+The site is served from the public repo `Iamgauravkanani/dealUp-link`, because the app repo is private
+and free GitHub Pages needs a public one. `deploy.sh` copies the public files there and pushes;
+the site updates about a minute later. Don't edit that repo directly: changes there are overwritten
+by the next deploy.
+
+## Store links
+
+If a store link changes, update it in `applinks/index.html` (`ANDROID_URL`, `IOS_URL`) and in `index.html`
+(store buttons and the JSON-LD `downloadUrl`).
+
+## Domain and DNS (GoDaddy)
+
+- `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- `CNAME` for `www`: `iamgauravkanani.github.io`

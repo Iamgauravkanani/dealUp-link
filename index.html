@@ -1,35 +1,371 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DealUp — Connect. Deal. Grow.</title>
-  <meta name="description" content="DealUp — for unlimited broadcast. Website coming soon.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DealUp – Dealer-to-Dealer Mobile Trading &amp; Unlimited Broadcast App</title>
+  <meta name="description" content="DealUp is the dealer-to-dealer trading app for mobile phone dealers in India. Broadcast what you need or have to every dealer in one tap, get replies, chat and close deals faster. Free on Android and iPhone.">
+  <meta name="keywords" content="DealUp, dealer app, mobile phone dealers, mobile trading app, dealer to dealer, broadcast app, mobile stock trading, B2B mobile trading India">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://dealup09.com/">
   <meta name="theme-color" content="#2DB82D">
-  <meta property="og:title" content="DealUp — Connect. Deal. Grow.">
-  <meta property="og:image" content="https://dealup09.com/logo.jpg">
-  <link rel="icon" href="/logo.jpg">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.jpg">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: #f4f7f4; color: #1d252c; min-height: 100vh;
-      display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center;
-    }
-    img { width: 200px; height: 200px; }
-    p { color: #5b6670; margin: 8px 0 24px; }
-    a {
-      display: inline-block; background: #2DB82D; color: #fff; text-decoration: none;
-      padding: 14px 28px; border-radius: 14px; font-weight: 600;
-    }
-  </style>
+  <meta name="author" content="DealUp">
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DealUp">
+  <meta property="og:url" content="https://dealup09.com/">
+  <meta property="og:title" content="DealUp – Dealer-to-Dealer Mobile Trading App">
+  <meta property="og:description" content="Broadcast what you need or have to every dealer in one tap. Get replies, chat and close deals faster. Free on Android and iPhone.">
+  <meta property="og:image" content="https://dealup09.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DealUp app logo with a QR code to download the app">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DealUp – Dealer-to-Dealer Mobile Trading App">
+  <meta name="twitter:description" content="Broadcast what you need or have to every dealer in one tap. Free on Android and iPhone.">
+  <meta name="twitter:image" content="https://dealup09.com/assets/og-image.jpg">
+
+  <!-- App store smart banner (Safari on iPhone) -->
+  <meta name="apple-itunes-app" content="app-id=6800830848">
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dealup09.com/#org",
+        "name": "DealUp",
+        "url": "https://dealup09.com/",
+        "logo": "https://dealup09.com/assets/icon-512.png",
+        "slogan": "Connect. Deal. Grow."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dealup09.com/#website",
+        "url": "https://dealup09.com/",
+        "name": "DealUp",
+        "publisher": { "@id": "https://dealup09.com/#org" },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "DealUp",
+        "operatingSystem": "Android, iOS",
+        "applicationCategory": "BusinessApplication",
+        "description": "Dealer-to-dealer trading app for mobile phone dealers. Broadcast requirements, get replies, chat and close deals.",
+        "image": "https://dealup09.com/assets/icon-512.png",
+        "installUrl": "https://dealup09.com/applinks/",
+        "downloadUrl": [
+          "https://play.google.com/store/apps/details?id=com.dealup.zeronine.ai",
+          "https://apps.apple.com/in/app/dealup/id6800830848"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "publisher": { "@id": "https://dealup09.com/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is DealUp?",
+            "acceptedAnswer": { "@type": "Answer", "text": "DealUp is a dealer-to-dealer trading app for mobile phone dealers. You broadcast what you need or what you have in stock, other dealers reply with offers, and you chat and close the deal inside the app." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is DealUp free to download?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. DealUp is free to download on Google Play for Android and on the App Store for iPhone." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I sign up?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Download the app and sign in with your mobile number. You will get a one-time password (OTP) by SMS to verify it." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does DealUp read my contacts?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Only if you agree. DealUp asks before it checks your contacts to show which of them are already dealers on DealUp, and you can turn this off at any time in Settings." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I type in Gujarati or Hindi?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can write broadcasts and chats in Gujarati, Hindi, English or a mix of them." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <main>
-    <img src="/logo.jpg" alt="DealUp — Connect. Deal. Grow.">
-    <p>Our website is coming soon.</p>
-    <a href="/applinks/">Get the app</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="/" aria-label="DealUp home">
+        <img src="/assets/dealup-icon.png" alt="" width="36" height="36">
+        <span>Deal<b>Up</b></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#download">Download</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="/applinks/">Get the app</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+        <span class="grid"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot"></span> Made for mobile phone dealers</p>
+          <h1 id="hero-title" class="reveal">
+            One broadcast.<br>
+            <span class="grad">Every dealer.</span><br>
+            Deals done faster.
+          </h1>
+          <p class="lead reveal">
+            DealUp is the dealer-to-dealer trading app. Post what you <strong>need</strong> or what you have
+            <strong>available</strong>, reach your whole dealer network in one tap, then chat and close the deal.
+          </p>
+          <div class="store-buttons reveal">
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.dealup.zeronine.ai" rel="noopener" target="_blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186c-.37-.367-.61-.926-.61-1.583V3.397c0-.657.24-1.216.61-1.583zm11.39 11.39l2.457 2.458-11.134 6.428 8.677-8.886zm0-2.408L6.322 1.91 17.456 8.34l-2.457 2.456zm1.205 1.204l3.528 2.037c.806.466.806 1.226 0 1.692l-3.528 2.037-2.316-2.316 2.316-2.316z"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+            <a class="store-btn" href="https://apps.apple.com/in/app/dealup/id6800830848" rel="noopener" target="_blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 1.01-2.87-.96.04-2.12.64-2.79 1.43-.59.68-1.1 1.77-.96 2.81 1.08.08 2.12-.59 2.74-1.37z"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+          </div>
+          <div class="hero-qr reveal">
+            <img src="/qr/dealup-qr.png" alt="QR code to download the DealUp app" width="84" height="84" loading="eager">
+            <p><strong>On a computer?</strong><br>Scan with your phone camera to download.</p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div id="hero-3d" class="hero-3d" role="img" aria-label="A 3D character holding a phone that shows the DealUp download QR code"></div>
+          <!-- Shown until the 3D scene loads, and when 3D is not available -->
+          <div class="hero-fallback" aria-hidden="true">
+            <div class="phone-3d">
+              <div class="phone-screen">
+                <div class="ps-head"><img src="/assets/dealup-icon.png" alt="" width="28" height="28"> DealUp</div>
+                <img class="ps-qr" src="/qr/dealup-qr.png" alt="" width="200" height="200">
+                <p>Scan to get the app</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Need</span><i>✦</i><span>Available</span><i>✦</i><span>Broadcast</span><i>✦</i><span>Replies</span><i>✦</i><span>Chats</span><i>✦</i><span>Deal Closed ✓</span><i>✦</i><span>Status</span><i>✦</i><span>Dealer network</span><i>✦</i>
+        <span>Need</span><i>✦</i><span>Available</span><i>✦</i><span>Broadcast</span><i>✦</i><span>Replies</span><i>✦</i><span>Chats</span><i>✦</i><span>Deal Closed ✓</span><i>✦</i><span>Status</span><i>✦</i><span>Dealer network</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Features</p>
+          <h2 id="features-title">Everything a dealer needs to trade on the go</h2>
+          <p>Built like the chat app you already use every day, with a trading layer on top.</p>
+        </header>
+        <div class="feature-grid">
+          <article class="card tilt reveal">
+            <div class="icon i-green"><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zm13.5 1A4.5 4.5 0 0 0 14 8v8a4.47 4.47 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></div>
+            <h3>Unlimited broadcast</h3>
+            <p>Send one <b>Need</b> or <b>Available</b> post to all your dealers or a chosen list, in a single tap. No more forwarding the same message again and again.</p>
+          </article>
+          <article class="card tilt reveal">
+            <div class="icon i-blue"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg></div>
+            <h3>Requests inbox</h3>
+            <p>Every requirement lands in one place, split into <b>Received</b> and <b>Sent</b>. Reply with your offer or skip to the next one.</p>
+          </article>
+          <article class="card tilt reveal">
+            <div class="icon i-teal"><svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6 2 11c0 2.4 1.1 4.6 2.9 6.2L4 22l4.6-2.3c1.1.3 2.2.5 3.4.5 5.5 0 10-4 10-9S17.5 2 12 2z"/></svg></div>
+            <h3>Fast dealer chats</h3>
+            <p>A reply opens a one-to-one chat with that dealer, with read ticks and the full request history in the thread.</p>
+          </article>
+          <article class="card tilt reveal">
+            <div class="icon i-gold"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></div>
+            <h3>Close the deal</h3>
+            <p>Pick the dealer you traded with and mark it <b>Deal Closed</b>. The requirement disappears for everyone else, so nobody chases a sold item.</p>
+          </article>
+          <article class="card tilt reveal">
+            <div class="icon i-purple"><svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1a4.2 4.2 0 0 1 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg></div>
+            <h3>Your dealer network</h3>
+            <p>See which of your contacts already trade on DealUp, search the dealer directory, and build broadcast lists for the dealers you work with most.</p>
+          </article>
+          <article class="card tilt reveal">
+            <div class="icon i-pink"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7z"/></svg></div>
+            <h3>Status &amp; your language</h3>
+            <p>Share stock updates as a Status, and type in <b>Gujarati</b>, <b>Hindi</b> or <b>English</b>, the way you already talk to dealers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section how" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">How it works</p>
+          <h2 id="how-title">From requirement to deal in three steps</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="num" aria-hidden="true">1</span>
+            <h3>Sign in with your number</h3>
+            <p>Download DealUp and verify your mobile number with a one-time OTP. Your dealer profile is ready in seconds.</p>
+          </li>
+          <li class="step reveal">
+            <span class="num" aria-hidden="true">2</span>
+            <h3>Broadcast Need or Available</h3>
+            <p>Write the model, quantity and rate, choose the deal type and who should get it, and send.</p>
+          </li>
+          <li class="step reveal">
+            <span class="num" aria-hidden="true">3</span>
+            <h3>Get replies, chat, close</h3>
+            <p>Dealers reply with offers. Chat with the best one and mark the deal closed when it's done.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= DOWNLOAD / QR ================= -->
+    <section class="section download" id="download" aria-labelledby="download-title">
+      <div class="container download-inner">
+        <div class="poster-wrap reveal">
+          <div class="poster tilt" data-tilt-max="12">
+            <img src="/qr/dealup-qr-poster.png" alt="DealUp poster with a QR code: scan to get the app on Android or iPhone" width="700" height="1000" loading="lazy">
+          </div>
+          <span class="orbit o1" aria-hidden="true"></span>
+          <span class="orbit o2" aria-hidden="true"></span>
+        </div>
+        <div class="download-copy">
+          <p class="kicker reveal">Download</p>
+          <h2 id="download-title" class="reveal">Scan. Download. Start dealing.</h2>
+          <p class="reveal">Point your phone camera at the QR code. It opens <b>Google Play</b> on Android and the <b>App Store</b> on iPhone automatically, so it's one QR for everyone.</p>
+          <div class="qr-card reveal">
+            <img src="/qr/dealup-qr.png" alt="DealUp download QR code" width="150" height="150" loading="lazy">
+            <div>
+              <p class="qr-link">dealup09.com/applinks</p>
+              <p class="muted">Share this link or QR with any dealer. It works on every phone.</p>
+              <div class="qr-actions">
+                <a class="btn btn-ghost btn-sm" href="/qr/dealup-qr.png" download="DealUp-QR.png">Download QR</a>
+                <a class="btn btn-ghost btn-sm" href="/qr/dealup-qr-poster.png" download="DealUp-QR-Poster.png">Download poster</a>
+              </div>
+            </div>
+          </div>
+          <div class="store-buttons reveal">
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.dealup.zeronine.ai" rel="noopener" target="_blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186c-.37-.367-.61-.926-.61-1.583V3.397c0-.657.24-1.216.61-1.583zm11.39 11.39l2.457 2.458-11.134 6.428 8.677-8.886zm0-2.408L6.322 1.91 17.456 8.34l-2.457 2.456zm1.205 1.204l3.528 2.037c.806.466.806 1.226 0 1.692l-3.528 2.037-2.316-2.316 2.316-2.316z"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+            <a class="store-btn" href="https://apps.apple.com/in/app/dealup/id6800830848" rel="noopener" target="_blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 1.01-2.87-.96.04-2.12.64-2.79 1.43-.59.68-1.1 1.77-.96 2.81 1.08.08 2.12-.59 2.74-1.37z"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <header class="section-head reveal">
+          <p class="kicker">FAQ</p>
+          <h2 id="faq-title">Questions dealers ask</h2>
+        </header>
+        <div class="faq-list">
+          <details class="reveal" open>
+            <summary>What is DealUp?</summary>
+            <p>DealUp is a dealer-to-dealer trading app for mobile phone dealers. You broadcast what you need or what you have in stock, other dealers reply with offers, and you chat and close the deal inside the app.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is DealUp free to download?</summary>
+            <p>Yes. DealUp is free to download on Google Play for Android and on the App Store for iPhone.</p>
+          </details>
+          <details class="reveal">
+            <summary>How do I sign up?</summary>
+            <p>Download the app and sign in with your mobile number. You will get a one-time password (OTP) by SMS to verify it.</p>
+          </details>
+          <details class="reveal">
+            <summary>Does DealUp read my contacts?</summary>
+            <p>Only if you agree. DealUp asks before it checks your contacts to show which of them are already dealers on DealUp, and you can turn this off at any time in Settings.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can I type in Gujarati or Hindi?</summary>
+            <p>Yes. You can write broadcasts and chats in Gujarati, Hindi, English or a mix of them.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta-inner reveal">
+        <div>
+          <h2 id="cta-title">Your next deal is one broadcast away.</h2>
+          <p>Join DealUp free on Android and iPhone.</p>
+        </div>
+        <a class="btn btn-light" href="/applinks/">Get DealUp now →</a>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="DealUp home">
+          <img src="/assets/dealup-icon.png" alt="" width="32" height="32" loading="lazy">
+          <span>Deal<b>Up</b></span>
+        </a>
+        <p>Connect. Deal. Grow.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#download">Download</a></li>
+          <li><a href="https://dealup09mobile.blogspot.com/2026/08/dealup-privacy-policy.html" rel="noopener" target="_blank">Privacy policy</a></li>
+        </ul>
+      </nav>
+      <p class="copy">© <span id="year">2026</span> DealUp. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script type="module" src="/js/scene.min.js"></script>
 </body>
 </html>
