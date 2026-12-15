@@ -6,6 +6,8 @@ The DealUp landing page and the smart app link, hosted on GitHub Pages.
 | --- | --- | --- |
 | `/` | `index.html` | Landing page with the 3D hero, features, QR download and FAQ |
 | `/applinks/` | `applinks/index.html` | Smart app link: Android → Google Play, iPhone/iPad → App Store, computer → both buttons |
+| `/join/?g=…&c=…` | `join/index.html` | Group invite link: opens the app if installed, otherwise the store (the invite is kept through install and signup) |
+| `/.well-known/` | `assetlinks.json`, `apple-app-site-association` | Let Android and iPhone open `/join/` links directly in the app. `assetlinks.json` must list the **App signing key** SHA-256 from Play Console |
 | `/qr/` | `qr/*.png` | Download QR code and printable poster (both point to `/applinks/`) |
 | any other | `404.html` | Not-found page |
 

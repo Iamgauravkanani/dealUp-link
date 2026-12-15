@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["A2589WP8VN.com.dealup.zeronine.ai"],
+        "components": [{ "/": "/join" }, { "/": "/join/*" }]
+      }
+    ]
+  }
+}

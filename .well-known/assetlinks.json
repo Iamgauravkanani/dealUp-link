@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dealup.zeronine.ai",
+      "sha256_cert_fingerprints": [
+        "59:51:4A:8B:86:5D:A3:F5:AB:72:31:74:6F:AF:4D:CF:37:90:89:6F:D4:44:FD:95:DB:F4:B3:56:6D:4A:14:34",
+        "3D:D8:BD:47:A9:33:6E:41:19:F4:FC:43:7E:FC:11:76:09:5D:F7:6A:FD:62:07:2A:E0:D4:7D:F3:81:D4:BC:1B",
+        "D3:F0:1B:C2:12:15:F5:1A:87:88:72:72:47:84:EA:C0:80:6E:D0:F1:73:6B:B5:EA:46:87:30:28:EB:5D:85:7A"
+      ]
+    }
+  }
+]
